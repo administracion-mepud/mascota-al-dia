@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://administracion-mepud.github.io/mascota-al-dia/sitemap.xml
